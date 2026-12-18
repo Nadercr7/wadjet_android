@@ -34,26 +34,7 @@ jobs:
       run: chmod +x gradlew
 
     - name: Supply offline Firebase resources for CI only
-      run: |
-        if [ ! -f app/google-services.json ]; then
-          cat > app/google-services.json <<'JSON'
-          {
-            "project_info": {
-              "project_number": "100000000000",
-              "project_id": "demo-wadjet-local"
-            },
-            "client": [{
-              "client_info": {
-                "mobilesdk_app_id": "1:100000000000:android:0000000000000000",
-                "android_client_info": {"package_name": "com.wadjet.app"}
-              },
-              "oauth_client": [{"client_id": "offline-ci.invalid", "client_type": 3}],
-              "api_key": [{"current_key": "offline-ci-placeholder"}]
-            }],
-            "configuration_version": "1"
-          }
-          JSON
-        fi
+      run: cp -n .github/ci-firebase.json app/google-services.json
 
     - name: Run Lint
       run: ./gradlew lint --console=plain
