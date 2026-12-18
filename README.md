@@ -1,6 +1,16 @@
+![Wadjet for Android](project-header.svg)
+
+# Wadjet for Android
+
+Android companion to the Wadjet heritage platform.
+
+[Web project](https://github.com/Nadercr7/wadjet_v2) · [Case study](https://nadercr7.github.io/work/wadjet_v2/). Check the API configuration before pairing a build with a server.
+
+---
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=220&section=header&text=𓂀%20WADJET&fontSize=72&fontColor=D4AF37&fontAlignY=35&desc=Android%20%E2%80%94%20Egyptian%20Heritage%20AI&descSize=18&descColor=C4A265&descAlignY=55&animation=fadeIn" width="100%" />
+
 
 <br/>
 
