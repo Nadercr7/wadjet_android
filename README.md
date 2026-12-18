@@ -156,3 +156,7 @@ Android companion to the Wadjet heritage platform.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=100&section=footer" width="100%" />
 
 </div>
+
+## CI build configuration
+
+The build job uses dummy Firebase resources when the local project file is absent. The offline CI artifact is for build checks. It cannot verify sign-in, push delivery or live Firebase access. Supply your own authorized app/google-services.json for local integration testing. Keep that file out of version control. Release builds are separate.
